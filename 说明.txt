@@ -27,3 +27,8 @@ Share-Zip 是一个轻量级的密码共享文件解压工具，支持多种常�
 项目地址：
 ----------
 https://gitee.com/share-zip/share-zip
+https://github.com/sharezip/sharezip
+
+BUG和建议：
+----------
+https://gitee.com/share-zip/share-zip/issues
