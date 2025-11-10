@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="共享解压是一款密码共享解压工具，支持ZIP、7Z、RAR等20+种压缩格式，无需密码直接解压，集成Windows右键菜单，操作简单便捷。">
+    <meta name="keywords" content="共享解压,密码共享,解压工具,免密码解压,压缩文件解压,ZIP解压,7Z解压,RAR解压,右键菜单解压,文件解压软件">
+    <title>共享解压 - 免密码解压工具|支持ZIP/7Z/RAR等20+格式|右键菜单集成</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            background: #ff5252;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .features {
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            margin: 50px 0;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .how-it-works {
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 50px 0;
+        }
+
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            line-height: 50px;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .download {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .download h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .download p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .features, .how-it-works {
+                padding: 30px 20px;
+            }
+            
+            .steps {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>共享解压</h1>
+            <p class="subtitle">免密码解压工具，支持ZIP、7Z、RAR等20+种压缩格式，集成Windows右键菜单</p>
+            <a href="https://gitee.com/share-zip/share-zip/releases/download/1.0/share-zip.zip" class="cta-button" download>立即下载</a>
+        </header>
+
+        <section class="features">
+            <h2 class="section-title">为什么选择共享解压免密码解压工具？</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔓</div>
+                    <h3 class="feature-title">密码共享</h3>
+                    <p>通过密码共享机制，无需到处寻找解压密码，告别繁琐的密码输入过程</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🗂️</div>
+                    <h3 class="feature-title">多格式支持</h3>
+                    <p>支持ZIP、7Z、RAR、TAR、GZ、BZ2、XZ、LZ、LZMA等多种常见压缩格式</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🖱️</div>
+                    <h3 class="feature-title">右键菜单集成</h3>
+                    <p>深度集成Windows右键菜单，操作更便捷，解压更高效</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">两种解压方式</h3>
+                    <p>支持解压到当前位置或指定位置，满足不同使用场景需求</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <h2 class="section-title">如何使用共享解压工具</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>下载软件</h3>
+                    <p>下载共享解压软件并以管理员身份运行"注册右键菜单.bat"</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>右键菜单</h3>
+                    <p>在任意支持的压缩文件上右键点击，选择解压选项</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>选择方式</h3>
+                    <p>选择"解压到当前位置"或"解压到指定位置"</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>完成解压</h3>
+                    <p>软件自动处理解压过程，快速获得解压文件</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="download">
+            <h2>立即体验共享解压</h2>
+            <p>让解压变得更简单，提高工作效率</p>
+            <a href="https://gitee.com/share-zip/share-zip/releases/download/1.0/share-zip.zip" class="cta-button" download>下载共享解压</a>
+            <p style="margin-top: 20px; font-size: 1rem;">下载后请以管理员身份运行"注册右键菜单.bat"完成安装</p>
+        </section>
+
+        <section class="faq" style="background: rgba(255,255,255,0.9); border-radius: 20px; padding: 50px; margin: 50px 0;">
+            <h2 class="section-title">常见问题</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: left;">
+                <div style="margin-bottom: 30px;">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Q: 什么是密码共享机制？</h3>
+                    <p>密码共享机制是我们独特的技术，通过云端共享密码数据库，让您无需手动输入密码即可解压受保护的压缩文件。</p>
+                </div>
+                
+                <div style="margin-bottom: 30px;">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Q: 支持哪些压缩格式？</h3>
+                    <p>我们支持ZIP、7Z、RAR、TAR、GZ、BZ2、XZ、LZ、LZMA等20多种常见压缩格式。</p>
+                </div>
+                
+                <div style="margin-bottom: 30px;">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Q: 安装时为什么要管理员权限？</h3>
+                    <p>因为需要在Windows注册表中添加右键菜单项，这需要管理员权限才能完成。</p>
+                </div>
+                
+                <div style="margin-bottom: 30px;">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Q: 解压后的文件保存在哪里？</h3>
+                    <p>您可以选择"解压到当前位置"（与压缩文件同目录）或"解压到指定位置"（自定义目录）。</p>
+                </div>
+                
+                <div style="margin-bottom: 30px;">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Q: 为什么叫共享解压？</h3>
+                    <p>"共享解压"是我们产品的核心理念，通过密码共享技术，让解压变得更简单。用户无需再为寻找解压密码而烦恼，真正实现一键解压，提高工作效率。</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 共享解压. 让解压变得更简单.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;"><a href="https://gitee.com/share-zip/share-zip" style="color: white; text-decoration: none;">项目地址</a></p>
+        </footer>
+    </div>
+</body>
+</html>
